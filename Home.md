@@ -1,1 +1,1 @@
-Welcome to the C103 wiki! In this app, you can identify your family members!
+Welcome to the C103 wiki!
